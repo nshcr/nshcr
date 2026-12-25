@@ -22,7 +22,7 @@ quadrantChart
     quadrant-2 Maintainers
     quadrant-3 Passing
     quadrant-4 Issue-led
-    gitbutler: [0.721, 0.828]
+    gitbutler: [0.692, 0.828]
     DockAutoHide: [0.080, 0.650]
     jjc: [0.080, 0.350]
     obsidian-linter: [0.148, 0.230]
@@ -69,8 +69,8 @@ quadrantChart
 | | Active Repositories | 18 | - |
 | | Core Projects (Member/Collab) | 3 | - |
 | **Authored** | **Issues Created** | **13** | **14.3%** |
-| | 🟢 Open Issues | 6 | 6.6% |
-| | ⚫ Closed Issues | 7 | 7.7% |
+| | 🟢 Open Issues | 1 | 1.1% |
+| | ⚫ Closed Issues | 12 | 13.2% |
 | | **Pull Requests Created** | **56** | **61.5%** |
 | | 🟣 Merged PRs | 47 | 51.6% |
 | | 🟢 Open PRs | 0 | 0.0% |
@@ -81,4 +81,4 @@ quadrantChart
 
 </details>
 
-<sub>Last updated: 2026-12-24 00:03:15 UTC</sub>
+<sub>Last updated: 2026-12-25 00:03:05 UTC</sub>
