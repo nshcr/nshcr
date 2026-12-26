@@ -1,5 +1,6 @@
 ###### Recent Contributions
 
+- 🟣 **[gitbutlerapp/gitbutler](https://github.com/gitbutlerapp/gitbutler)** · [#17742](https://github.com/gitbutlerapp/gitbutler/pull/17742) fix(gpui): support terminal IME composition and full-width cursors · 💬 1 · *today*
 - 🟣 **[Byron/dua-cli](https://github.com/Byron/dua-cli)** · [#379](https://github.com/Byron/dua-cli/pull/379) Match macOS `du` allocation accounting · 💬 4 · *4 months ago*
 - 🟣 **[nshcr/jjc](https://github.com/nshcr/jjc)** · [#5](https://github.com/nshcr/jjc/pull/5) test: stabilize terminal resize exit timing · *4 months ago*
 - 🟣 **[nshcr/jjc](https://github.com/nshcr/jjc)** · [#4](https://github.com/nshcr/jjc/pull/4) test: expand realistic terminal coverage · *4 months ago*
@@ -9,7 +10,6 @@
 - 🟣 **[mayflies-app/DockAutoHide](https://github.com/mayflies-app/DockAutoHide)** · [#8](https://github.com/mayflies-app/DockAutoHide/pull/8) build: update app icon to DockAutoHide · *8 months ago*
 - 🟣 **[mayflies-app/DockAutoHide](https://github.com/mayflies-app/DockAutoHide)** · [#7](https://github.com/mayflies-app/DockAutoHide/pull/7) build: disable app sandbox and enable apple events in entitlements · *8 months ago*
 - 🟣 **[mayflies-app/DockAutoHide](https://github.com/mayflies-app/DockAutoHide)** · [#6](https://github.com/mayflies-app/DockAutoHide/pull/6) build: remove test targets from scheme · *8 months ago*
-- 🟣 **[mayflies-app/DockAutoHide](https://github.com/mayflies-app/DockAutoHide)** · [#5](https://github.com/mayflies-app/DockAutoHide/pull/5) fix: base smart switching on actual dock geometry · *8 months ago*
 
 ###### Overview
 
@@ -22,7 +22,7 @@ quadrantChart
     quadrant-2 Maintainers
     quadrant-3 Passing
     quadrant-4 Issue-led
-    gitbutler: [0.692, 0.828]
+    gitbutler: [0.695, 0.831]
     DockAutoHide: [0.080, 0.650]
     jjc: [0.080, 0.350]
     obsidian-linter: [0.148, 0.230]
@@ -47,7 +47,7 @@ quadrantChart
 
 | Rank | Repository | Authored | Participated | Total |
 |:----:|------------|----------:|-------------:|------:|
-| **1** | [gitbutlerapp/gitbutler](https://github.com/gitbutlerapp/gitbutler) | 43 | 15 | **58** |
+| **1** | [gitbutlerapp/gitbutler](https://github.com/gitbutlerapp/gitbutler) | 44 | 15 | **59** |
 | **2** | [mayflies-app/DockAutoHide](https://github.com/mayflies-app/DockAutoHide) | 10 | 0 | **10** |
 | **3** | [lwouis/alt-tab-macos](https://github.com/lwouis/alt-tab-macos) | 1 | 3 | **4** |
 | **4** | [nshcr/jjc](https://github.com/nshcr/jjc) | 2 | 0 | **2** |
@@ -65,20 +65,20 @@ quadrantChart
 
 | Category | Metric | Count | Percentage |
 |----------|--------|------:|----------:|
-| **Overview** | **Total Contributions** | **91** | **100%** |
+| **Overview** | **Total Contributions** | **92** | **100%** |
 | | Active Repositories | 18 | - |
 | | Core Projects (Member/Collab) | 3 | - |
-| **Authored** | **Issues Created** | **13** | **14.3%** |
+| **Authored** | **Issues Created** | **13** | **14.1%** |
 | | 🟢 Open Issues | 1 | 1.1% |
-| | ⚫ Closed Issues | 12 | 13.2% |
-| | **Pull Requests Created** | **56** | **61.5%** |
-| | 🟣 Merged PRs | 47 | 51.6% |
+| | ⚫ Closed Issues | 12 | 13.0% |
+| | **Pull Requests Created** | **57** | **62.0%** |
+| | 🟣 Merged PRs | 48 | 52.2% |
 | | 🟢 Open PRs | 0 | 0.0% |
-| | 🔴 Closed PRs | 9 | 9.9% |
-| **Participated** | **Comments & Discussions** | **21** | **23.1%** |
+| | 🔴 Closed PRs | 9 | 9.8% |
+| **Participated** | **Comments & Discussions** | **21** | **22.8%** |
 | | **Code Reviews** | **1** | **1.1%** |
 | | **Assigned Issues** | **0** | **0.0%** |
 
 </details>
 
-<sub>Last updated: 2026-12-25 00:03:05 UTC</sub>
+<sub>Last updated: 2026-12-26 00:03:21 UTC</sub>
