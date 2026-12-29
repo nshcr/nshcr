@@ -1,15 +1,15 @@
 ###### Recent Contributions
 
-- 🟣 **[gitbutlerapp/gitbutler](https://github.com/gitbutlerapp/gitbutler)** · [#17742](https://github.com/gitbutlerapp/gitbutler/pull/17742) fix(gpui): support terminal IME composition and full-width cursors · 💬 1 · *2 days ago*
+- 🟣 **[gitbutlerapp/gitbutler](https://github.com/gitbutlerapp/gitbutler)** · [#17742](https://github.com/gitbutlerapp/gitbutler/pull/17742) fix(gpui): support terminal IME composition and full-width cursors · 💬 1 · *3 days ago*
 - 🟣 **[Byron/dua-cli](https://github.com/Byron/dua-cli)** · [#379](https://github.com/Byron/dua-cli/pull/379) Match macOS `du` allocation accounting · 💬 4 · *4 months ago*
 - 🟣 **[nshcr/jjc](https://github.com/nshcr/jjc)** · [#5](https://github.com/nshcr/jjc/pull/5) test: stabilize terminal resize exit timing · *4 months ago*
 - 🟣 **[nshcr/jjc](https://github.com/nshcr/jjc)** · [#4](https://github.com/nshcr/jjc/pull/4) test: expand realistic terminal coverage · *4 months ago*
 - 🟣 **[nshcr/jj-codex](https://github.com/nshcr/jj-codex)** · [#1](https://github.com/nshcr/jj-codex/pull/1) docs: improve GitHub project page · *5 months ago*
-- 🟣 **[mayflies-app/DockAutoHide](https://github.com/mayflies-app/DockAutoHide)** · [#10](https://github.com/mayflies-app/DockAutoHide/pull/10) ci: enhance release workflow with validation and notarization · *8 months ago*
-- 🟣 **[mayflies-app/DockAutoHide](https://github.com/mayflies-app/DockAutoHide)** · [#9](https://github.com/mayflies-app/DockAutoHide/pull/9) build: upgrade Xcode build version to 2640 · *8 months ago*
-- 🟣 **[mayflies-app/DockAutoHide](https://github.com/mayflies-app/DockAutoHide)** · [#8](https://github.com/mayflies-app/DockAutoHide/pull/8) build: update app icon to DockAutoHide · *8 months ago*
-- 🟣 **[mayflies-app/DockAutoHide](https://github.com/mayflies-app/DockAutoHide)** · [#7](https://github.com/mayflies-app/DockAutoHide/pull/7) build: disable app sandbox and enable apple events in entitlements · *8 months ago*
-- 🟣 **[mayflies-app/DockAutoHide](https://github.com/mayflies-app/DockAutoHide)** · [#6](https://github.com/mayflies-app/DockAutoHide/pull/6) build: remove test targets from scheme · *8 months ago*
+- 🟣 **[mayflies-app/DockAutoHide](https://github.com/mayflies-app/DockAutoHide)** · [#10](https://github.com/mayflies-app/DockAutoHide/pull/10) ci: enhance release workflow with validation and notarization · *9 months ago*
+- 🟣 **[mayflies-app/DockAutoHide](https://github.com/mayflies-app/DockAutoHide)** · [#9](https://github.com/mayflies-app/DockAutoHide/pull/9) build: upgrade Xcode build version to 2640 · *9 months ago*
+- 🟣 **[mayflies-app/DockAutoHide](https://github.com/mayflies-app/DockAutoHide)** · [#8](https://github.com/mayflies-app/DockAutoHide/pull/8) build: update app icon to DockAutoHide · *9 months ago*
+- 🟣 **[mayflies-app/DockAutoHide](https://github.com/mayflies-app/DockAutoHide)** · [#7](https://github.com/mayflies-app/DockAutoHide/pull/7) build: disable app sandbox and enable apple events in entitlements · *9 months ago*
+- 🟣 **[mayflies-app/DockAutoHide](https://github.com/mayflies-app/DockAutoHide)** · [#6](https://github.com/mayflies-app/DockAutoHide/pull/6) build: remove test targets from scheme · *9 months ago*
 
 ###### Overview
 
@@ -81,4 +81,4 @@ quadrantChart
 
 </details>
 
-<sub>Last updated: 2026-12-28 00:03:21 UTC</sub>
+<sub>Last updated: 2026-12-29 00:03:06 UTC</sub>
