@@ -1,6 +1,6 @@
 ###### Recent Contributions
 
-- 🟣 **[gitbutlerapp/gitbutler](https://github.com/gitbutlerapp/gitbutler)** · [#17742](https://github.com/gitbutlerapp/gitbutler/pull/17742) fix(gpui): support terminal IME composition and full-width cursors · 💬 1 · *4 days ago*
+- 🟣 **[gitbutlerapp/gitbutler](https://github.com/gitbutlerapp/gitbutler)** · [#17742](https://github.com/gitbutlerapp/gitbutler/pull/17742) fix(gpui): support terminal IME composition and full-width cursors · 💬 1 · *5 days ago*
 - 🟣 **[Byron/dua-cli](https://github.com/Byron/dua-cli)** · [#379](https://github.com/Byron/dua-cli/pull/379) Match macOS `du` allocation accounting · 💬 4 · *4 months ago*
 - 🟣 **[nshcr/jjc](https://github.com/nshcr/jjc)** · [#5](https://github.com/nshcr/jjc/pull/5) test: stabilize terminal resize exit timing · *4 months ago*
 - 🟣 **[nshcr/jjc](https://github.com/nshcr/jjc)** · [#4](https://github.com/nshcr/jjc/pull/4) test: expand realistic terminal coverage · *4 months ago*
@@ -81,4 +81,4 @@ quadrantChart
 
 </details>
 
-<sub>Last updated: 2026-12-30 00:03:16 UTC</sub>
+<sub>Last updated: 2026-12-31 00:03:05 UTC</sub>
